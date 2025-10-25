@@ -1,0 +1,26 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env/
+# Jupyter
+.ipynb_checkpoints
+# data / weights / large outputs
+data/
+data_dcm_nocut/
+dicom_frames_16/
+weights/
+ceus_*/
+trainlog_*/
+results_*/
+# OS
+.DS_Store
+# logs
+*.log
+img_grey/
+img_grey_png/
+openclip/
+viclip_hf/

@@ -1,0 +1,1134 @@
+/home/xuminxuan/anaconda3/envs/Internvideo/lib/python3.9/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/database2/xuminxuan/InternVideo_0422/models/backbones/internvideo2/internvl_clip_vision.py:149: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/database2/xuminxuan/InternVideo_0422/models/backbones/internvideo2/internvideo2.py:148: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/xuminxuan/anaconda3/envs/Internvideo/lib/python3.9/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/database2/xuminxuan/InternVideo_0422/models/backbones/internvideo2/internvideo2_clip_vision.py:143: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+2025-05-10 13:31:07.829697: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2025-05-10 13:31:07.853521: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1746855067.875387 1622921 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1746855067.882195 1622921 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1746855067.899218 1622921 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1746855067.899338 1622921 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1746855067.899376 1622921 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1746855067.899412 1622921 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-05-10 13:31:07.904614: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[2025-05-10 13:31:10,712] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+/database2/xuminxuan/InternVideo_0422/models/backbones/internvideo2/internvideo2.py:722: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(config.vision_encoder.pretrained, map_location='cpu')
+/database2/xuminxuan/InternVideo_0422/model_factory.py:103: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(intern_ckpt_path, map_location='cpu')
+Loading BERT from: weights/bert-large-uncased
+Contents: ['pytorch_model.bin', 'tokenizer.json', 'config.json', 'vocab.txt', 'tokenizer_config.json']
+=== InternVideo2Encoder vision_encoder sub-modules ===
+vision_encoder
+vision_encoder.patch_embed
+vision_encoder.patch_embed.proj
+vision_encoder.patch_embed.norm
+vision_encoder.blocks
+vision_encoder.blocks.0
+vision_encoder.blocks.0.norm1
+vision_encoder.blocks.0.attn
+vision_encoder.blocks.0.attn.qkv
+vision_encoder.blocks.0.attn.attn_drop
+vision_encoder.blocks.0.attn.proj
+vision_encoder.blocks.0.attn.proj_drop
+vision_encoder.blocks.0.attn.q_norm
+vision_encoder.blocks.0.attn.k_norm
+vision_encoder.blocks.0.ls1
+vision_encoder.blocks.0.drop_path1
+vision_encoder.blocks.0.norm2
+vision_encoder.blocks.0.mlp
+vision_encoder.blocks.0.mlp.fc1
+vision_encoder.blocks.0.mlp.act
+vision_encoder.blocks.0.mlp.drop1
+vision_encoder.blocks.0.mlp.fc2
+vision_encoder.blocks.0.mlp.drop2
+vision_encoder.blocks.0.ls2
+vision_encoder.blocks.0.drop_path2
+vision_encoder.blocks.1
+vision_encoder.blocks.1.norm1
+vision_encoder.blocks.1.attn
+vision_encoder.blocks.1.attn.qkv
+vision_encoder.blocks.1.attn.attn_drop
+vision_encoder.blocks.1.attn.proj
+vision_encoder.blocks.1.attn.proj_drop
+vision_encoder.blocks.1.attn.q_norm
+vision_encoder.blocks.1.attn.k_norm
+vision_encoder.blocks.1.ls1
+vision_encoder.blocks.1.drop_path1
+vision_encoder.blocks.1.norm2
+vision_encoder.blocks.1.mlp
+vision_encoder.blocks.1.mlp.fc1
+vision_encoder.blocks.1.mlp.act
+vision_encoder.blocks.1.mlp.drop1
+vision_encoder.blocks.1.mlp.fc2
+vision_encoder.blocks.1.mlp.drop2
+vision_encoder.blocks.1.ls2
+vision_encoder.blocks.1.drop_path2
+vision_encoder.blocks.2
+vision_encoder.blocks.2.norm1
+vision_encoder.blocks.2.attn
+vision_encoder.blocks.2.attn.qkv
+vision_encoder.blocks.2.attn.attn_drop
+vision_encoder.blocks.2.attn.proj
+vision_encoder.blocks.2.attn.proj_drop
+vision_encoder.blocks.2.attn.q_norm
+vision_encoder.blocks.2.attn.k_norm
+vision_encoder.blocks.2.ls1
+vision_encoder.blocks.2.drop_path1
+vision_encoder.blocks.2.norm2
+vision_encoder.blocks.2.mlp
+vision_encoder.blocks.2.mlp.fc1
+vision_encoder.blocks.2.mlp.act
+vision_encoder.blocks.2.mlp.drop1
+vision_encoder.blocks.2.mlp.fc2
+vision_encoder.blocks.2.mlp.drop2
+vision_encoder.blocks.2.ls2
+vision_encoder.blocks.2.drop_path2
+vision_encoder.blocks.3
+vision_encoder.blocks.3.norm1
+vision_encoder.blocks.3.attn
+vision_encoder.blocks.3.attn.qkv
+vision_encoder.blocks.3.attn.attn_drop
+vision_encoder.blocks.3.attn.proj
+vision_encoder.blocks.3.attn.proj_drop
+vision_encoder.blocks.3.attn.q_norm
+vision_encoder.blocks.3.attn.k_norm
+vision_encoder.blocks.3.ls1
+vision_encoder.blocks.3.drop_path1
+vision_encoder.blocks.3.norm2
+vision_encoder.blocks.3.mlp
+vision_encoder.blocks.3.mlp.fc1
+vision_encoder.blocks.3.mlp.act
+vision_encoder.blocks.3.mlp.drop1
+vision_encoder.blocks.3.mlp.fc2
+vision_encoder.blocks.3.mlp.drop2
+vision_encoder.blocks.3.ls2
+vision_encoder.blocks.3.drop_path2
+vision_encoder.blocks.4
+vision_encoder.blocks.4.norm1
+vision_encoder.blocks.4.attn
+vision_encoder.blocks.4.attn.qkv
+vision_encoder.blocks.4.attn.attn_drop
+vision_encoder.blocks.4.attn.proj
+vision_encoder.blocks.4.attn.proj_drop
+vision_encoder.blocks.4.attn.q_norm
+vision_encoder.blocks.4.attn.k_norm
+vision_encoder.blocks.4.ls1
+vision_encoder.blocks.4.drop_path1
+vision_encoder.blocks.4.norm2
+vision_encoder.blocks.4.mlp
+vision_encoder.blocks.4.mlp.fc1
+vision_encoder.blocks.4.mlp.act
+vision_encoder.blocks.4.mlp.drop1
+vision_encoder.blocks.4.mlp.fc2
+vision_encoder.blocks.4.mlp.drop2
+vision_encoder.blocks.4.ls2
+vision_encoder.blocks.4.drop_path2
+vision_encoder.blocks.5
+vision_encoder.blocks.5.norm1
+vision_encoder.blocks.5.attn
+vision_encoder.blocks.5.attn.qkv
+vision_encoder.blocks.5.attn.attn_drop
+vision_encoder.blocks.5.attn.proj
+vision_encoder.blocks.5.attn.proj_drop
+vision_encoder.blocks.5.attn.q_norm
+vision_encoder.blocks.5.attn.k_norm
+vision_encoder.blocks.5.ls1
+vision_encoder.blocks.5.drop_path1
+vision_encoder.blocks.5.norm2
+vision_encoder.blocks.5.mlp
+vision_encoder.blocks.5.mlp.fc1
+vision_encoder.blocks.5.mlp.act
+vision_encoder.blocks.5.mlp.drop1
+vision_encoder.blocks.5.mlp.fc2
+vision_encoder.blocks.5.mlp.drop2
+vision_encoder.blocks.5.ls2
+vision_encoder.blocks.5.drop_path2
+vision_encoder.blocks.6
+vision_encoder.blocks.6.norm1
+vision_encoder.blocks.6.attn
+vision_encoder.blocks.6.attn.qkv
+vision_encoder.blocks.6.attn.attn_drop
+vision_encoder.blocks.6.attn.proj
+vision_encoder.blocks.6.attn.proj_drop
+vision_encoder.blocks.6.attn.q_norm
+vision_encoder.blocks.6.attn.k_norm
+vision_encoder.blocks.6.ls1
+vision_encoder.blocks.6.drop_path1
+vision_encoder.blocks.6.norm2
+vision_encoder.blocks.6.mlp
+vision_encoder.blocks.6.mlp.fc1
+vision_encoder.blocks.6.mlp.act
+vision_encoder.blocks.6.mlp.drop1
+vision_encoder.blocks.6.mlp.fc2
+vision_encoder.blocks.6.mlp.drop2
+vision_encoder.blocks.6.ls2
+vision_encoder.blocks.6.drop_path2
+vision_encoder.blocks.7
+vision_encoder.blocks.7.norm1
+vision_encoder.blocks.7.attn
+vision_encoder.blocks.7.attn.qkv
+vision_encoder.blocks.7.attn.attn_drop
+vision_encoder.blocks.7.attn.proj
+vision_encoder.blocks.7.attn.proj_drop
+vision_encoder.blocks.7.attn.q_norm
+vision_encoder.blocks.7.attn.k_norm
+vision_encoder.blocks.7.ls1
+vision_encoder.blocks.7.drop_path1
+vision_encoder.blocks.7.norm2
+vision_encoder.blocks.7.mlp
+vision_encoder.blocks.7.mlp.fc1
+vision_encoder.blocks.7.mlp.act
+vision_encoder.blocks.7.mlp.drop1
+vision_encoder.blocks.7.mlp.fc2
+vision_encoder.blocks.7.mlp.drop2
+vision_encoder.blocks.7.ls2
+vision_encoder.blocks.7.drop_path2
+vision_encoder.blocks.8
+vision_encoder.blocks.8.norm1
+vision_encoder.blocks.8.attn
+vision_encoder.blocks.8.attn.qkv
+vision_encoder.blocks.8.attn.attn_drop
+vision_encoder.blocks.8.attn.proj
+vision_encoder.blocks.8.attn.proj_drop
+vision_encoder.blocks.8.attn.q_norm
+vision_encoder.blocks.8.attn.k_norm
+vision_encoder.blocks.8.ls1
+vision_encoder.blocks.8.drop_path1
+vision_encoder.blocks.8.norm2
+vision_encoder.blocks.8.mlp
+vision_encoder.blocks.8.mlp.fc1
+vision_encoder.blocks.8.mlp.act
+vision_encoder.blocks.8.mlp.drop1
+vision_encoder.blocks.8.mlp.fc2
+vision_encoder.blocks.8.mlp.drop2
+vision_encoder.blocks.8.ls2
+vision_encoder.blocks.8.drop_path2
+vision_encoder.blocks.9
+vision_encoder.blocks.9.norm1
+vision_encoder.blocks.9.attn
+vision_encoder.blocks.9.attn.qkv
+vision_encoder.blocks.9.attn.attn_drop
+vision_encoder.blocks.9.attn.proj
+vision_encoder.blocks.9.attn.proj_drop
+vision_encoder.blocks.9.attn.q_norm
+vision_encoder.blocks.9.attn.k_norm
+vision_encoder.blocks.9.ls1
+vision_encoder.blocks.9.drop_path1
+vision_encoder.blocks.9.norm2
+vision_encoder.blocks.9.mlp
+vision_encoder.blocks.9.mlp.fc1
+vision_encoder.blocks.9.mlp.act
+vision_encoder.blocks.9.mlp.drop1
+vision_encoder.blocks.9.mlp.fc2
+vision_encoder.blocks.9.mlp.drop2
+vision_encoder.blocks.9.ls2
+vision_encoder.blocks.9.drop_path2
+vision_encoder.blocks.10
+vision_encoder.blocks.10.norm1
+vision_encoder.blocks.10.attn
+vision_encoder.blocks.10.attn.qkv
+vision_encoder.blocks.10.attn.attn_drop
+vision_encoder.blocks.10.attn.proj
+vision_encoder.blocks.10.attn.proj_drop
+vision_encoder.blocks.10.attn.q_norm
+vision_encoder.blocks.10.attn.k_norm
+vision_encoder.blocks.10.ls1
+vision_encoder.blocks.10.drop_path1
+vision_encoder.blocks.10.norm2
+vision_encoder.blocks.10.mlp
+vision_encoder.blocks.10.mlp.fc1
+vision_encoder.blocks.10.mlp.act
+vision_encoder.blocks.10.mlp.drop1
+vision_encoder.blocks.10.mlp.fc2
+vision_encoder.blocks.10.mlp.drop2
+vision_encoder.blocks.10.ls2
+vision_encoder.blocks.10.drop_path2
+vision_encoder.blocks.11
+vision_encoder.blocks.11.norm1
+vision_encoder.blocks.11.attn
+vision_encoder.blocks.11.attn.qkv
+vision_encoder.blocks.11.attn.attn_drop
+vision_encoder.blocks.11.attn.proj
+vision_encoder.blocks.11.attn.proj_drop
+vision_encoder.blocks.11.attn.q_norm
+vision_encoder.blocks.11.attn.k_norm
+vision_encoder.blocks.11.ls1
+vision_encoder.blocks.11.drop_path1
+vision_encoder.blocks.11.norm2
+vision_encoder.blocks.11.mlp
+vision_encoder.blocks.11.mlp.fc1
+vision_encoder.blocks.11.mlp.act
+vision_encoder.blocks.11.mlp.drop1
+vision_encoder.blocks.11.mlp.fc2
+vision_encoder.blocks.11.mlp.drop2
+vision_encoder.blocks.11.ls2
+vision_encoder.blocks.11.drop_path2
+vision_encoder.blocks.12
+vision_encoder.blocks.12.norm1
+vision_encoder.blocks.12.attn
+vision_encoder.blocks.12.attn.qkv
+vision_encoder.blocks.12.attn.attn_drop
+vision_encoder.blocks.12.attn.proj
+vision_encoder.blocks.12.attn.proj_drop
+vision_encoder.blocks.12.attn.q_norm
+vision_encoder.blocks.12.attn.k_norm
+vision_encoder.blocks.12.ls1
+vision_encoder.blocks.12.drop_path1
+vision_encoder.blocks.12.norm2
+vision_encoder.blocks.12.mlp
+vision_encoder.blocks.12.mlp.fc1
+vision_encoder.blocks.12.mlp.act
+vision_encoder.blocks.12.mlp.drop1
+vision_encoder.blocks.12.mlp.fc2
+vision_encoder.blocks.12.mlp.drop2
+vision_encoder.blocks.12.ls2
+vision_encoder.blocks.12.drop_path2
+vision_encoder.blocks.13
+vision_encoder.blocks.13.norm1
+vision_encoder.blocks.13.attn
+vision_encoder.blocks.13.attn.qkv
+vision_encoder.blocks.13.attn.attn_drop
+vision_encoder.blocks.13.attn.proj
+vision_encoder.blocks.13.attn.proj_drop
+vision_encoder.blocks.13.attn.q_norm
+vision_encoder.blocks.13.attn.k_norm
+vision_encoder.blocks.13.ls1
+vision_encoder.blocks.13.drop_path1
+vision_encoder.blocks.13.norm2
+vision_encoder.blocks.13.mlp
+vision_encoder.blocks.13.mlp.fc1
+vision_encoder.blocks.13.mlp.act
+vision_encoder.blocks.13.mlp.drop1
+vision_encoder.blocks.13.mlp.fc2
+vision_encoder.blocks.13.mlp.drop2
+vision_encoder.blocks.13.ls2
+vision_encoder.blocks.13.drop_path2
+vision_encoder.blocks.14
+vision_encoder.blocks.14.norm1
+vision_encoder.blocks.14.attn
+vision_encoder.blocks.14.attn.qkv
+vision_encoder.blocks.14.attn.attn_drop
+vision_encoder.blocks.14.attn.proj
+vision_encoder.blocks.14.attn.proj_drop
+vision_encoder.blocks.14.attn.q_norm
+vision_encoder.blocks.14.attn.k_norm
+vision_encoder.blocks.14.ls1
+vision_encoder.blocks.14.drop_path1
+vision_encoder.blocks.14.norm2
+vision_encoder.blocks.14.mlp
+vision_encoder.blocks.14.mlp.fc1
+vision_encoder.blocks.14.mlp.act
+vision_encoder.blocks.14.mlp.drop1
+vision_encoder.blocks.14.mlp.fc2
+vision_encoder.blocks.14.mlp.drop2
+vision_encoder.blocks.14.ls2
+vision_encoder.blocks.14.drop_path2
+vision_encoder.blocks.15
+vision_encoder.blocks.15.norm1
+vision_encoder.blocks.15.attn
+vision_encoder.blocks.15.attn.qkv
+vision_encoder.blocks.15.attn.attn_drop
+vision_encoder.blocks.15.attn.proj
+vision_encoder.blocks.15.attn.proj_drop
+vision_encoder.blocks.15.attn.q_norm
+vision_encoder.blocks.15.attn.k_norm
+vision_encoder.blocks.15.ls1
+vision_encoder.blocks.15.drop_path1
+vision_encoder.blocks.15.norm2
+vision_encoder.blocks.15.mlp
+vision_encoder.blocks.15.mlp.fc1
+vision_encoder.blocks.15.mlp.act
+vision_encoder.blocks.15.mlp.drop1
+vision_encoder.blocks.15.mlp.fc2
+vision_encoder.blocks.15.mlp.drop2
+vision_encoder.blocks.15.ls2
+vision_encoder.blocks.15.drop_path2
+vision_encoder.blocks.16
+vision_encoder.blocks.16.norm1
+vision_encoder.blocks.16.attn
+vision_encoder.blocks.16.attn.qkv
+vision_encoder.blocks.16.attn.attn_drop
+vision_encoder.blocks.16.attn.proj
+vision_encoder.blocks.16.attn.proj_drop
+vision_encoder.blocks.16.attn.q_norm
+vision_encoder.blocks.16.attn.k_norm
+vision_encoder.blocks.16.ls1
+vision_encoder.blocks.16.drop_path1
+vision_encoder.blocks.16.norm2
+vision_encoder.blocks.16.mlp
+vision_encoder.blocks.16.mlp.fc1
+vision_encoder.blocks.16.mlp.act
+vision_encoder.blocks.16.mlp.drop1
+vision_encoder.blocks.16.mlp.fc2
+vision_encoder.blocks.16.mlp.drop2
+vision_encoder.blocks.16.ls2
+vision_encoder.blocks.16.drop_path2
+vision_encoder.blocks.17
+vision_encoder.blocks.17.norm1
+vision_encoder.blocks.17.attn
+vision_encoder.blocks.17.attn.qkv
+vision_encoder.blocks.17.attn.attn_drop
+vision_encoder.blocks.17.attn.proj
+vision_encoder.blocks.17.attn.proj_drop
+vision_encoder.blocks.17.attn.q_norm
+vision_encoder.blocks.17.attn.k_norm
+vision_encoder.blocks.17.ls1
+vision_encoder.blocks.17.drop_path1
+vision_encoder.blocks.17.norm2
+vision_encoder.blocks.17.mlp
+vision_encoder.blocks.17.mlp.fc1
+vision_encoder.blocks.17.mlp.act
+vision_encoder.blocks.17.mlp.drop1
+vision_encoder.blocks.17.mlp.fc2
+vision_encoder.blocks.17.mlp.drop2
+vision_encoder.blocks.17.ls2
+vision_encoder.blocks.17.drop_path2
+vision_encoder.blocks.18
+vision_encoder.blocks.18.norm1
+vision_encoder.blocks.18.attn
+vision_encoder.blocks.18.attn.qkv
+vision_encoder.blocks.18.attn.attn_drop
+vision_encoder.blocks.18.attn.proj
+vision_encoder.blocks.18.attn.proj_drop
+vision_encoder.blocks.18.attn.q_norm
+vision_encoder.blocks.18.attn.k_norm
+vision_encoder.blocks.18.ls1
+vision_encoder.blocks.18.drop_path1
+vision_encoder.blocks.18.norm2
+vision_encoder.blocks.18.mlp
+vision_encoder.blocks.18.mlp.fc1
+vision_encoder.blocks.18.mlp.act
+vision_encoder.blocks.18.mlp.drop1
+vision_encoder.blocks.18.mlp.fc2
+vision_encoder.blocks.18.mlp.drop2
+vision_encoder.blocks.18.ls2
+vision_encoder.blocks.18.drop_path2
+vision_encoder.blocks.19
+vision_encoder.blocks.19.norm1
+vision_encoder.blocks.19.attn
+vision_encoder.blocks.19.attn.qkv
+vision_encoder.blocks.19.attn.attn_drop
+vision_encoder.blocks.19.attn.proj
+vision_encoder.blocks.19.attn.proj_drop
+vision_encoder.blocks.19.attn.q_norm
+vision_encoder.blocks.19.attn.k_norm
+vision_encoder.blocks.19.ls1
+vision_encoder.blocks.19.drop_path1
+vision_encoder.blocks.19.norm2
+vision_encoder.blocks.19.mlp
+vision_encoder.blocks.19.mlp.fc1
+vision_encoder.blocks.19.mlp.act
+vision_encoder.blocks.19.mlp.drop1
+vision_encoder.blocks.19.mlp.fc2
+vision_encoder.blocks.19.mlp.drop2
+vision_encoder.blocks.19.ls2
+vision_encoder.blocks.19.drop_path2
+vision_encoder.blocks.20
+vision_encoder.blocks.20.norm1
+vision_encoder.blocks.20.attn
+vision_encoder.blocks.20.attn.qkv
+vision_encoder.blocks.20.attn.attn_drop
+vision_encoder.blocks.20.attn.proj
+vision_encoder.blocks.20.attn.proj_drop
+vision_encoder.blocks.20.attn.q_norm
+vision_encoder.blocks.20.attn.k_norm
+vision_encoder.blocks.20.ls1
+vision_encoder.blocks.20.drop_path1
+vision_encoder.blocks.20.norm2
+vision_encoder.blocks.20.mlp
+vision_encoder.blocks.20.mlp.fc1
+vision_encoder.blocks.20.mlp.act
+vision_encoder.blocks.20.mlp.drop1
+vision_encoder.blocks.20.mlp.fc2
+vision_encoder.blocks.20.mlp.drop2
+vision_encoder.blocks.20.ls2
+vision_encoder.blocks.20.drop_path2
+vision_encoder.blocks.21
+vision_encoder.blocks.21.norm1
+vision_encoder.blocks.21.attn
+vision_encoder.blocks.21.attn.qkv
+vision_encoder.blocks.21.attn.attn_drop
+vision_encoder.blocks.21.attn.proj
+vision_encoder.blocks.21.attn.proj_drop
+vision_encoder.blocks.21.attn.q_norm
+vision_encoder.blocks.21.attn.k_norm
+vision_encoder.blocks.21.ls1
+vision_encoder.blocks.21.drop_path1
+vision_encoder.blocks.21.norm2
+vision_encoder.blocks.21.mlp
+vision_encoder.blocks.21.mlp.fc1
+vision_encoder.blocks.21.mlp.act
+vision_encoder.blocks.21.mlp.drop1
+vision_encoder.blocks.21.mlp.fc2
+vision_encoder.blocks.21.mlp.drop2
+vision_encoder.blocks.21.ls2
+vision_encoder.blocks.21.drop_path2
+vision_encoder.blocks.22
+vision_encoder.blocks.22.norm1
+vision_encoder.blocks.22.attn
+vision_encoder.blocks.22.attn.qkv
+vision_encoder.blocks.22.attn.attn_drop
+vision_encoder.blocks.22.attn.proj
+vision_encoder.blocks.22.attn.proj_drop
+vision_encoder.blocks.22.attn.q_norm
+vision_encoder.blocks.22.attn.k_norm
+vision_encoder.blocks.22.ls1
+vision_encoder.blocks.22.drop_path1
+vision_encoder.blocks.22.norm2
+vision_encoder.blocks.22.mlp
+vision_encoder.blocks.22.mlp.fc1
+vision_encoder.blocks.22.mlp.act
+vision_encoder.blocks.22.mlp.drop1
+vision_encoder.blocks.22.mlp.fc2
+vision_encoder.blocks.22.mlp.drop2
+vision_encoder.blocks.22.ls2
+vision_encoder.blocks.22.drop_path2
+vision_encoder.blocks.23
+vision_encoder.blocks.23.norm1
+vision_encoder.blocks.23.attn
+vision_encoder.blocks.23.attn.qkv
+vision_encoder.blocks.23.attn.attn_drop
+vision_encoder.blocks.23.attn.proj
+vision_encoder.blocks.23.attn.proj_drop
+vision_encoder.blocks.23.attn.q_norm
+vision_encoder.blocks.23.attn.k_norm
+vision_encoder.blocks.23.ls1
+vision_encoder.blocks.23.drop_path1
+vision_encoder.blocks.23.norm2
+vision_encoder.blocks.23.mlp
+vision_encoder.blocks.23.mlp.fc1
+vision_encoder.blocks.23.mlp.act
+vision_encoder.blocks.23.mlp.drop1
+vision_encoder.blocks.23.mlp.fc2
+vision_encoder.blocks.23.mlp.drop2
+vision_encoder.blocks.23.ls2
+vision_encoder.blocks.23.drop_path2
+vision_encoder.blocks.24
+vision_encoder.blocks.24.norm1
+vision_encoder.blocks.24.attn
+vision_encoder.blocks.24.attn.qkv
+vision_encoder.blocks.24.attn.attn_drop
+vision_encoder.blocks.24.attn.proj
+vision_encoder.blocks.24.attn.proj_drop
+vision_encoder.blocks.24.attn.q_norm
+vision_encoder.blocks.24.attn.k_norm
+vision_encoder.blocks.24.ls1
+vision_encoder.blocks.24.drop_path1
+vision_encoder.blocks.24.norm2
+vision_encoder.blocks.24.mlp
+vision_encoder.blocks.24.mlp.fc1
+vision_encoder.blocks.24.mlp.act
+vision_encoder.blocks.24.mlp.drop1
+vision_encoder.blocks.24.mlp.fc2
+vision_encoder.blocks.24.mlp.drop2
+vision_encoder.blocks.24.ls2
+vision_encoder.blocks.24.drop_path2
+vision_encoder.blocks.25
+vision_encoder.blocks.25.norm1
+vision_encoder.blocks.25.attn
+vision_encoder.blocks.25.attn.qkv
+vision_encoder.blocks.25.attn.attn_drop
+vision_encoder.blocks.25.attn.proj
+vision_encoder.blocks.25.attn.proj_drop
+vision_encoder.blocks.25.attn.q_norm
+vision_encoder.blocks.25.attn.k_norm
+vision_encoder.blocks.25.ls1
+vision_encoder.blocks.25.drop_path1
+vision_encoder.blocks.25.norm2
+vision_encoder.blocks.25.mlp
+vision_encoder.blocks.25.mlp.fc1
+vision_encoder.blocks.25.mlp.act
+vision_encoder.blocks.25.mlp.drop1
+vision_encoder.blocks.25.mlp.fc2
+vision_encoder.blocks.25.mlp.drop2
+vision_encoder.blocks.25.ls2
+vision_encoder.blocks.25.drop_path2
+vision_encoder.blocks.26
+vision_encoder.blocks.26.norm1
+vision_encoder.blocks.26.attn
+vision_encoder.blocks.26.attn.qkv
+vision_encoder.blocks.26.attn.attn_drop
+vision_encoder.blocks.26.attn.proj
+vision_encoder.blocks.26.attn.proj_drop
+vision_encoder.blocks.26.attn.q_norm
+vision_encoder.blocks.26.attn.k_norm
+vision_encoder.blocks.26.ls1
+vision_encoder.blocks.26.drop_path1
+vision_encoder.blocks.26.norm2
+vision_encoder.blocks.26.mlp
+vision_encoder.blocks.26.mlp.fc1
+vision_encoder.blocks.26.mlp.act
+vision_encoder.blocks.26.mlp.drop1
+vision_encoder.blocks.26.mlp.fc2
+vision_encoder.blocks.26.mlp.drop2
+vision_encoder.blocks.26.ls2
+vision_encoder.blocks.26.drop_path2
+vision_encoder.blocks.27
+vision_encoder.blocks.27.norm1
+vision_encoder.blocks.27.attn
+vision_encoder.blocks.27.attn.qkv
+vision_encoder.blocks.27.attn.attn_drop
+vision_encoder.blocks.27.attn.proj
+vision_encoder.blocks.27.attn.proj_drop
+vision_encoder.blocks.27.attn.q_norm
+vision_encoder.blocks.27.attn.k_norm
+vision_encoder.blocks.27.ls1
+vision_encoder.blocks.27.drop_path1
+vision_encoder.blocks.27.norm2
+vision_encoder.blocks.27.mlp
+vision_encoder.blocks.27.mlp.fc1
+vision_encoder.blocks.27.mlp.act
+vision_encoder.blocks.27.mlp.drop1
+vision_encoder.blocks.27.mlp.fc2
+vision_encoder.blocks.27.mlp.drop2
+vision_encoder.blocks.27.ls2
+vision_encoder.blocks.27.drop_path2
+vision_encoder.blocks.28
+vision_encoder.blocks.28.norm1
+vision_encoder.blocks.28.attn
+vision_encoder.blocks.28.attn.qkv
+vision_encoder.blocks.28.attn.attn_drop
+vision_encoder.blocks.28.attn.proj
+vision_encoder.blocks.28.attn.proj_drop
+vision_encoder.blocks.28.attn.q_norm
+vision_encoder.blocks.28.attn.k_norm
+vision_encoder.blocks.28.ls1
+vision_encoder.blocks.28.drop_path1
+vision_encoder.blocks.28.norm2
+vision_encoder.blocks.28.mlp
+vision_encoder.blocks.28.mlp.fc1
+vision_encoder.blocks.28.mlp.act
+vision_encoder.blocks.28.mlp.drop1
+vision_encoder.blocks.28.mlp.fc2
+vision_encoder.blocks.28.mlp.drop2
+vision_encoder.blocks.28.ls2
+vision_encoder.blocks.28.drop_path2
+vision_encoder.blocks.29
+vision_encoder.blocks.29.norm1
+vision_encoder.blocks.29.attn
+vision_encoder.blocks.29.attn.qkv
+vision_encoder.blocks.29.attn.attn_drop
+vision_encoder.blocks.29.attn.proj
+vision_encoder.blocks.29.attn.proj_drop
+vision_encoder.blocks.29.attn.q_norm
+vision_encoder.blocks.29.attn.k_norm
+vision_encoder.blocks.29.ls1
+vision_encoder.blocks.29.drop_path1
+vision_encoder.blocks.29.norm2
+vision_encoder.blocks.29.mlp
+vision_encoder.blocks.29.mlp.fc1
+vision_encoder.blocks.29.mlp.act
+vision_encoder.blocks.29.mlp.drop1
+vision_encoder.blocks.29.mlp.fc2
+vision_encoder.blocks.29.mlp.drop2
+vision_encoder.blocks.29.ls2
+vision_encoder.blocks.29.drop_path2
+vision_encoder.blocks.30
+vision_encoder.blocks.30.norm1
+vision_encoder.blocks.30.attn
+vision_encoder.blocks.30.attn.qkv
+vision_encoder.blocks.30.attn.attn_drop
+vision_encoder.blocks.30.attn.proj
+vision_encoder.blocks.30.attn.proj_drop
+vision_encoder.blocks.30.attn.q_norm
+vision_encoder.blocks.30.attn.k_norm
+vision_encoder.blocks.30.ls1
+vision_encoder.blocks.30.drop_path1
+vision_encoder.blocks.30.norm2
+vision_encoder.blocks.30.mlp
+vision_encoder.blocks.30.mlp.fc1
+vision_encoder.blocks.30.mlp.act
+vision_encoder.blocks.30.mlp.drop1
+vision_encoder.blocks.30.mlp.fc2
+vision_encoder.blocks.30.mlp.drop2
+vision_encoder.blocks.30.ls2
+vision_encoder.blocks.30.drop_path2
+vision_encoder.blocks.31
+vision_encoder.blocks.31.norm1
+vision_encoder.blocks.31.attn
+vision_encoder.blocks.31.attn.qkv
+vision_encoder.blocks.31.attn.attn_drop
+vision_encoder.blocks.31.attn.proj
+vision_encoder.blocks.31.attn.proj_drop
+vision_encoder.blocks.31.attn.q_norm
+vision_encoder.blocks.31.attn.k_norm
+vision_encoder.blocks.31.ls1
+vision_encoder.blocks.31.drop_path1
+vision_encoder.blocks.31.norm2
+vision_encoder.blocks.31.mlp
+vision_encoder.blocks.31.mlp.fc1
+vision_encoder.blocks.31.mlp.act
+vision_encoder.blocks.31.mlp.drop1
+vision_encoder.blocks.31.mlp.fc2
+vision_encoder.blocks.31.mlp.drop2
+vision_encoder.blocks.31.ls2
+vision_encoder.blocks.31.drop_path2
+vision_encoder.blocks.32
+vision_encoder.blocks.32.norm1
+vision_encoder.blocks.32.attn
+vision_encoder.blocks.32.attn.qkv
+vision_encoder.blocks.32.attn.attn_drop
+vision_encoder.blocks.32.attn.proj
+vision_encoder.blocks.32.attn.proj_drop
+vision_encoder.blocks.32.attn.q_norm
+vision_encoder.blocks.32.attn.k_norm
+vision_encoder.blocks.32.ls1
+vision_encoder.blocks.32.drop_path1
+vision_encoder.blocks.32.norm2
+vision_encoder.blocks.32.mlp
+vision_encoder.blocks.32.mlp.fc1
+vision_encoder.blocks.32.mlp.act
+vision_encoder.blocks.32.mlp.drop1
+vision_encoder.blocks.32.mlp.fc2
+vision_encoder.blocks.32.mlp.drop2
+vision_encoder.blocks.32.ls2
+vision_encoder.blocks.32.drop_path2
+vision_encoder.blocks.33
+vision_encoder.blocks.33.norm1
+vision_encoder.blocks.33.attn
+vision_encoder.blocks.33.attn.qkv
+vision_encoder.blocks.33.attn.attn_drop
+vision_encoder.blocks.33.attn.proj
+vision_encoder.blocks.33.attn.proj_drop
+vision_encoder.blocks.33.attn.q_norm
+vision_encoder.blocks.33.attn.k_norm
+vision_encoder.blocks.33.ls1
+vision_encoder.blocks.33.drop_path1
+vision_encoder.blocks.33.norm2
+vision_encoder.blocks.33.mlp
+vision_encoder.blocks.33.mlp.fc1
+vision_encoder.blocks.33.mlp.act
+vision_encoder.blocks.33.mlp.drop1
+vision_encoder.blocks.33.mlp.fc2
+vision_encoder.blocks.33.mlp.drop2
+vision_encoder.blocks.33.ls2
+vision_encoder.blocks.33.drop_path2
+vision_encoder.blocks.34
+vision_encoder.blocks.34.norm1
+vision_encoder.blocks.34.attn
+vision_encoder.blocks.34.attn.qkv
+vision_encoder.blocks.34.attn.attn_drop
+vision_encoder.blocks.34.attn.proj
+vision_encoder.blocks.34.attn.proj_drop
+vision_encoder.blocks.34.attn.q_norm
+vision_encoder.blocks.34.attn.k_norm
+vision_encoder.blocks.34.ls1
+vision_encoder.blocks.34.drop_path1
+vision_encoder.blocks.34.norm2
+vision_encoder.blocks.34.mlp
+vision_encoder.blocks.34.mlp.fc1
+vision_encoder.blocks.34.mlp.act
+vision_encoder.blocks.34.mlp.drop1
+vision_encoder.blocks.34.mlp.fc2
+vision_encoder.blocks.34.mlp.drop2
+vision_encoder.blocks.34.ls2
+vision_encoder.blocks.34.drop_path2
+vision_encoder.blocks.35
+vision_encoder.blocks.35.norm1
+vision_encoder.blocks.35.attn
+vision_encoder.blocks.35.attn.qkv
+vision_encoder.blocks.35.attn.attn_drop
+vision_encoder.blocks.35.attn.proj
+vision_encoder.blocks.35.attn.proj_drop
+vision_encoder.blocks.35.attn.q_norm
+vision_encoder.blocks.35.attn.k_norm
+vision_encoder.blocks.35.ls1
+vision_encoder.blocks.35.drop_path1
+vision_encoder.blocks.35.norm2
+vision_encoder.blocks.35.mlp
+vision_encoder.blocks.35.mlp.fc1
+vision_encoder.blocks.35.mlp.act
+vision_encoder.blocks.35.mlp.drop1
+vision_encoder.blocks.35.mlp.fc2
+vision_encoder.blocks.35.mlp.drop2
+vision_encoder.blocks.35.ls2
+vision_encoder.blocks.35.drop_path2
+vision_encoder.blocks.36
+vision_encoder.blocks.36.norm1
+vision_encoder.blocks.36.attn
+vision_encoder.blocks.36.attn.qkv
+vision_encoder.blocks.36.attn.attn_drop
+vision_encoder.blocks.36.attn.proj
+vision_encoder.blocks.36.attn.proj_drop
+vision_encoder.blocks.36.attn.q_norm
+vision_encoder.blocks.36.attn.k_norm
+vision_encoder.blocks.36.ls1
+vision_encoder.blocks.36.drop_path1
+vision_encoder.blocks.36.norm2
+vision_encoder.blocks.36.mlp
+vision_encoder.blocks.36.mlp.fc1
+vision_encoder.blocks.36.mlp.act
+vision_encoder.blocks.36.mlp.drop1
+vision_encoder.blocks.36.mlp.fc2
+vision_encoder.blocks.36.mlp.drop2
+vision_encoder.blocks.36.ls2
+vision_encoder.blocks.36.drop_path2
+vision_encoder.blocks.37
+vision_encoder.blocks.37.norm1
+vision_encoder.blocks.37.attn
+vision_encoder.blocks.37.attn.qkv
+vision_encoder.blocks.37.attn.attn_drop
+vision_encoder.blocks.37.attn.proj
+vision_encoder.blocks.37.attn.proj_drop
+vision_encoder.blocks.37.attn.q_norm
+vision_encoder.blocks.37.attn.k_norm
+vision_encoder.blocks.37.ls1
+vision_encoder.blocks.37.drop_path1
+vision_encoder.blocks.37.norm2
+vision_encoder.blocks.37.mlp
+vision_encoder.blocks.37.mlp.fc1
+vision_encoder.blocks.37.mlp.act
+vision_encoder.blocks.37.mlp.drop1
+vision_encoder.blocks.37.mlp.fc2
+vision_encoder.blocks.37.mlp.drop2
+vision_encoder.blocks.37.ls2
+vision_encoder.blocks.37.drop_path2
+vision_encoder.blocks.38
+vision_encoder.blocks.38.norm1
+vision_encoder.blocks.38.attn
+vision_encoder.blocks.38.attn.qkv
+vision_encoder.blocks.38.attn.attn_drop
+vision_encoder.blocks.38.attn.proj
+vision_encoder.blocks.38.attn.proj_drop
+vision_encoder.blocks.38.attn.q_norm
+vision_encoder.blocks.38.attn.k_norm
+vision_encoder.blocks.38.ls1
+vision_encoder.blocks.38.drop_path1
+vision_encoder.blocks.38.norm2
+vision_encoder.blocks.38.mlp
+vision_encoder.blocks.38.mlp.fc1
+vision_encoder.blocks.38.mlp.act
+vision_encoder.blocks.38.mlp.drop1
+vision_encoder.blocks.38.mlp.fc2
+vision_encoder.blocks.38.mlp.drop2
+vision_encoder.blocks.38.ls2
+vision_encoder.blocks.38.drop_path2
+vision_encoder.blocks.39
+vision_encoder.blocks.39.norm1
+vision_encoder.blocks.39.attn
+vision_encoder.blocks.39.attn.qkv
+vision_encoder.blocks.39.attn.attn_drop
+vision_encoder.blocks.39.attn.proj
+vision_encoder.blocks.39.attn.proj_drop
+vision_encoder.blocks.39.attn.q_norm
+vision_encoder.blocks.39.attn.k_norm
+vision_encoder.blocks.39.ls1
+vision_encoder.blocks.39.drop_path1
+vision_encoder.blocks.39.norm2
+vision_encoder.blocks.39.mlp
+vision_encoder.blocks.39.mlp.fc1
+vision_encoder.blocks.39.mlp.act
+vision_encoder.blocks.39.mlp.drop1
+vision_encoder.blocks.39.mlp.fc2
+vision_encoder.blocks.39.mlp.drop2
+vision_encoder.blocks.39.ls2
+vision_encoder.blocks.39.drop_path2
+vision_encoder.clip_projector
+vision_encoder.clip_projector.norm1_q
+vision_encoder.clip_projector.norm1_k
+vision_encoder.clip_projector.norm1_v
+vision_encoder.clip_projector.cross_attn
+vision_encoder.clip_projector.cross_attn.q
+vision_encoder.clip_projector.cross_attn.k
+vision_encoder.clip_projector.cross_attn.v
+vision_encoder.clip_projector.cross_attn.attn_drop
+vision_encoder.clip_projector.cross_attn.proj
+vision_encoder.clip_projector.cross_attn.proj_drop
+vision_encoder.clip_projector.drop_path
+vision_encoder.clip_decoder
+vision_encoder.clip_decoder.0
+vision_encoder.clip_decoder.0.head
+vision_encoder.clip_decoder.0.norm
+vision_encoder.clip_decoder.1
+vision_encoder.clip_decoder.1.head
+vision_encoder.clip_decoder.1.norm
+vision_encoder.clip_decoder.2
+vision_encoder.clip_decoder.2.head
+vision_encoder.clip_decoder.2.norm
+vision_encoder.clip_decoder.3
+vision_encoder.clip_decoder.3.head
+vision_encoder.clip_decoder.3.norm
+vision_encoder.clip_decoder.4
+vision_encoder.clip_decoder.4.head
+vision_encoder.clip_decoder.4.norm
+vision_encoder.clip_decoder.5
+vision_encoder.clip_decoder.5.head
+vision_encoder.clip_decoder.5.norm
+vision_encoder.final_clip_decoder
+vision_encoder.final_clip_decoder.head
+vision_encoder.final_clip_decoder.norm
+=== Last 4 vision_encoder sub-modules ===
+vision_encoder.clip_decoder.5.norm
+vision_encoder.final_clip_decoder
+vision_encoder.final_clip_decoder.head
+vision_encoder.final_clip_decoder.norm
+[DEBUG] Got 40 frames, expected >= 4
+[DEBUG] Pre-transpose arr.shape = (1, 4, 224, 224, 3)
+[DEBUG] Post-transpose arr.shape = (1, 4, 3, 224, 224)
+提取到视频特征 shape: torch.Size([1, 512])
+视频特征: [[ 6.08310774e-02  2.17161644e-02 -7.93531630e-03  2.97822226e-02
+  -2.75538769e-02  8.64319876e-02 -8.85143597e-03  6.20224252e-02
+   3.19756381e-02  4.58933674e-02 -2.22165789e-02 -9.82398074e-03
+  -5.18459305e-02 -2.57360702e-03 -2.96525378e-02 -1.67877413e-02
+  -1.31747887e-01 -4.15162416e-03  1.88992694e-01  4.71220575e-02
+   1.32700223e-02 -3.97642665e-02 -1.06083311e-03  2.09314823e-02
+  -5.97656611e-03 -1.65929161e-02  1.33912703e-02 -1.00232670e-02
+   4.72945720e-03  4.17543724e-02  4.32023257e-02 -3.59341092e-02
+   5.14744744e-02  8.14614445e-03 -3.86415608e-02 -4.29394096e-02
+  -3.33091617e-02  5.34287319e-02 -1.54777814e-03  2.44399011e-02
+  -3.97856021e-03  1.12611949e-02 -3.14591937e-02  2.99905259e-02
+   3.58045027e-02 -5.21829538e-02 -2.83430389e-04  1.36835668e-02
+   1.89694844e-03 -1.75309591e-02  7.17723966e-02  3.48942317e-02
+  -2.32709795e-02 -8.84838030e-03  4.34704171e-03  4.62766439e-02
+   3.77468839e-02 -6.81588193e-03 -4.37606163e-02 -2.91264020e-02
+  -7.19220610e-03 -6.66749850e-03 -2.00953949e-02  4.86639179e-02
+   3.34946439e-02 -1.72782410e-03 -3.68769653e-02  1.45508200e-02
+  -6.86436221e-02  3.04272287e-02  1.23440335e-02 -2.36518891e-03
+  -3.96325439e-02 -7.28010908e-02 -5.72174862e-02  3.17072645e-02
+  -2.74506025e-02  1.71050355e-02  8.24503526e-02 -8.16835612e-02
+   1.84410755e-02  1.86979081e-02  2.43345555e-02  1.97966341e-02
+   1.51764825e-02 -1.05483290e-02  3.96638587e-02 -1.59055907e-02
+   2.02050507e-02  5.98759837e-02 -1.58338808e-02 -3.70463505e-02
+  -7.53008574e-02 -2.20718719e-02  9.33975428e-02 -8.22917894e-02
+   8.63070972e-03  1.59164686e-02  2.84165405e-02 -9.88998543e-03
+  -1.33885313e-02 -3.74330990e-02 -8.53541074e-04  4.09059376e-02
+  -4.69520465e-02 -1.98738929e-02 -4.06721011e-02  5.59944473e-02
+  -8.73103589e-02  1.57382544e-02 -3.40940133e-02  8.59514773e-02
+  -2.99166944e-02  3.03314887e-02 -4.13004346e-02  1.00866251e-01
+  -6.35049120e-02  3.06095555e-03 -1.55870104e-02  1.87136546e-01
+  -2.28006728e-02 -2.05885544e-02 -1.85635202e-02 -1.69081297e-02
+  -1.21733025e-02  4.69209366e-02 -3.61248627e-02  1.07440285e-01
+   3.22007015e-02 -3.23864445e-02  1.76193602e-02 -6.53597852e-03
+  -4.15887944e-02  1.29303001e-02 -8.63199681e-03 -3.36196348e-02
+   8.80761743e-02 -5.59032708e-03  2.41745040e-02 -1.16696944e-02
+   3.34726945e-02  3.33817601e-02  8.07242170e-02 -5.43224365e-02
+   5.03619760e-02 -1.05091996e-01 -1.02401478e-02  2.17691790e-02
+   1.73158180e-02  7.01610418e-03 -6.47391975e-02 -7.91568216e-03
+   1.51993819e-02  1.87300071e-02 -1.51161803e-02 -3.67006212e-02
+   8.35953653e-03  2.68500187e-02 -2.94526061e-03 -1.74346659e-02
+   4.19711415e-03 -3.28357257e-02  5.14509752e-02 -2.54819747e-02
+  -4.49623950e-02  1.62744876e-02 -1.10860001e-02  7.52360187e-03
+   2.50437893e-02 -3.46591771e-02  5.04774973e-02  1.36661790e-02
+  -1.55011825e-02  2.30560005e-02  1.39193252e-01  6.78921491e-02
+  -1.08231930e-02 -5.56111522e-03 -1.99591275e-02 -1.42661715e-02
+  -4.80778590e-02  1.35978358e-02  9.03455094e-02  6.27684072e-02
+  -1.66347418e-02  4.08697128e-02 -3.54083478e-02 -2.62866989e-02
+  -2.66465358e-02 -3.65211144e-02 -2.20166557e-02 -7.81980343e-03
+   2.93636713e-02 -2.61007738e-03  4.52576280e-02 -6.70412928e-03
+   4.35852073e-02 -2.57767690e-03 -4.82032858e-02  4.17745076e-02
+   5.29379398e-02 -2.06601713e-02  2.34336057e-03 -4.59833536e-03
+  -2.43763793e-02 -7.73889478e-03  4.23252471e-02 -7.13351229e-03
+   5.19025624e-02  1.96208470e-02 -2.34578382e-02  1.40427118e-02
+   6.05949908e-02  1.24884257e-02 -7.41887093e-02 -6.75021391e-03
+   4.04917300e-02  4.83366325e-02  5.14994301e-02 -2.65724864e-02
+  -4.91114967e-02  1.02161402e-02 -2.89023034e-02  2.13903189e-02
+   3.00371088e-02  3.60835344e-02 -3.68149974e-03  1.41809974e-02
+   4.43668030e-02 -2.47783717e-02 -3.20433602e-02 -4.46225069e-02
+   3.00155394e-02 -1.47526339e-03 -2.51313820e-02  5.71892597e-03
+   1.48746083e-02  8.80993530e-02 -3.61993001e-03 -8.52519050e-02
+  -3.14481482e-02  8.77539348e-03  9.32509359e-03 -2.86938250e-02
+  -5.25856316e-02 -2.00683270e-02  3.87858264e-02 -5.48013893e-04
+  -2.51451265e-02 -1.49117429e-02 -2.10654978e-02  2.21302803e-03
+  -5.87716661e-02 -1.47632128e-02  2.08249409e-02  4.84562665e-03
+  -4.45627496e-02  2.72598900e-02  3.26868370e-02  2.45939776e-01
+   5.91171086e-02 -1.23359542e-02 -5.58989383e-02 -1.21358074e-02
+   8.18910003e-02 -2.01365370e-02  3.25466357e-02  2.46279147e-02
+  -1.39505873e-02  9.12925508e-03 -1.05235260e-02  2.46574581e-02
+   2.65246928e-02 -5.39924193e-04  2.52908655e-02 -9.83414799e-03
+  -9.28319898e-03 -1.57534368e-02 -9.58243385e-03 -2.78736930e-02
+  -1.53833982e-02 -9.86292735e-02 -2.52691749e-02  2.31716782e-02
+  -1.11731812e-01  6.86439574e-02 -9.19831917e-03 -1.67796742e-02
+   3.74061812e-04 -7.38046467e-02 -1.44912843e-02  6.16939478e-02
+  -4.56073247e-02 -7.05102533e-02  4.37813485e-03  3.67428362e-03
+   1.88816711e-02 -9.35111567e-03  2.61298511e-02  6.00470677e-02
+  -7.92189687e-03 -1.19420350e-01  7.68949930e-03  4.09028605e-02
+  -8.57092440e-03  5.26059717e-02 -1.31249176e-02  7.90363178e-03
+  -7.64177553e-03  1.37753058e-02  5.20783998e-02  1.63503794e-03
+  -1.30710974e-02 -9.35642719e-02 -3.83104496e-02  3.87781300e-02
+  -5.10292277e-02  3.87065299e-03  6.17505871e-02  6.41588867e-02
+  -1.69842448e-02  3.73544469e-02  1.43344989e-02 -3.54877412e-02
+   7.61966361e-03 -2.01137569e-02 -7.18272245e-03 -3.13973543e-03
+  -2.19541322e-02  2.01410335e-02  2.96212770e-02  9.19133145e-03
+   1.22439548e-01 -1.72430556e-02 -5.80023602e-03 -3.62840481e-02
+   6.91225603e-02  3.08758765e-02 -3.75278778e-02 -9.20836776e-02
+  -2.14780778e-01  1.12879863e-02 -2.16388032e-02 -4.22316566e-02
+  -2.00372394e-02 -3.56538966e-02  5.68573028e-02 -3.09094880e-03
+   2.55267657e-02  2.05314398e-01 -3.53887789e-02  3.12053729e-02
+  -2.25727190e-03  5.48458546e-02  5.94217405e-02  4.96481508e-02
+   4.82302066e-03  8.55104104e-02 -5.56261763e-02 -2.42452808e-02
+  -5.99689670e-02  2.95566935e-02 -5.71657456e-02 -1.66384839e-02
+   1.85698327e-02 -2.67637298e-02  1.21717881e-02  1.94789339e-02
+   2.11170521e-02 -2.07136329e-02  9.80184693e-03  2.09094281e-03
+  -4.37592482e-03  3.14368419e-02 -4.40581776e-02  3.24936323e-02
+   9.69240144e-02  1.85872521e-02  4.24219891e-02  1.53389992e-02
+  -6.21117949e-02 -8.01607128e-03  2.48087049e-02  1.46544473e-02
+  -2.05175187e-02 -6.95201606e-02  6.99073225e-02 -3.25828083e-02
+   1.00240670e-02 -4.28832024e-02  4.71466370e-02 -1.05613060e-02
+  -1.12413615e-02  5.43798022e-02 -5.04095890e-02 -3.99412438e-02
+   9.46103781e-03 -1.87856928e-02  1.95513456e-03 -1.80149656e-02
+  -3.84051092e-02  1.19294832e-02  7.03703286e-03 -8.68967827e-03
+   2.71437671e-02 -1.43898686e-03  4.54234853e-02 -5.64234564e-03
+  -7.46187195e-02 -1.56218410e-02 -8.66258666e-02  5.29203936e-02
+   5.66456467e-02  5.32929832e-03 -3.04541048e-02  3.62072401e-02
+  -2.58686859e-02  9.60345659e-03 -7.43830577e-03 -3.09793931e-02
+  -4.84698117e-02 -2.64572501e-02  1.40736001e-02 -8.86541046e-03
+  -3.68789658e-02 -2.04507844e-03 -1.12532806e-02 -6.59598503e-03
+   3.12126186e-02  9.32334550e-03  1.43728557e-03  4.19464074e-02
+   3.08026411e-02  1.11191887e-02  3.93542387e-02 -4.10275348e-02
+  -7.00946078e-02  2.04052087e-02  3.35775076e-05 -2.01439746e-02
+  -1.58698317e-02 -4.88522789e-03  6.92485720e-02 -4.92024161e-02
+  -3.41682285e-02 -2.40512248e-02  2.67920513e-02  4.60120067e-02
+   7.94945061e-02 -2.81744059e-02 -6.64014183e-03  3.71627361e-02
+  -1.16495714e-02  3.34795006e-02  1.12160444e-02  6.19345233e-02
+   5.69845363e-02 -3.05542406e-02 -2.46799160e-02 -4.46232371e-02
+   3.07418276e-02  9.79977660e-03  1.71407536e-02  2.52799038e-02
+  -5.11612743e-03  1.47025706e-02 -1.85664855e-02  1.87629629e-02
+   6.48308918e-02 -8.51320394e-04  6.34576753e-02 -1.10438563e-01
+   3.14795575e-03  4.12787590e-03 -1.49908941e-02  2.04585195e-02
+   5.67674777e-03  7.40578622e-02 -3.70035060e-02  2.10184678e-02
+  -2.07162797e-02 -1.15182083e-02  6.66909516e-02  7.84883462e-03
+  -1.61853675e-02  3.37341428e-02  6.15925379e-02  2.93639619e-02
+   3.42476107e-02 -5.43230996e-02  2.83029415e-02 -7.10682990e-03
+   5.65212825e-03  2.25248933e-02 -3.76063921e-02 -3.87981981e-02
+   3.39088477e-02 -2.64433771e-02 -6.87121451e-02 -1.69356409e-02
+   1.35099003e-02  1.79317240e-02 -3.99166578e-03  2.65750550e-02
+   3.89162032e-03  3.83570138e-03 -1.36735933e-02  4.66941483e-02
+  -5.35235479e-02 -7.30875647e-04 -4.59013171e-02  4.12612222e-03]]
+提取到文本特征 shape: torch.Size([1, 512])
+文本特征: [[-8.48317742e-02  5.41381687e-02 -6.59538386e-03 -1.54546567e-03
+   1.88034319e-03  2.01949058e-03 -9.27625075e-02  4.24708687e-02
+  -1.38610357e-03  2.82146782e-02 -6.18036389e-02  1.57729182e-02
+  -9.90274847e-02 -1.04966424e-02  2.38834228e-02 -9.66698229e-02
+  -2.44157668e-02  4.47208509e-02  3.40257026e-02  3.57385464e-02
+  -5.20331189e-02 -6.50798306e-02 -4.93582971e-02  7.78059140e-02
+  -1.33491028e-03 -1.23889688e-02  5.37331961e-03  1.12754153e-02
+   6.53026346e-03  5.98804792e-03  1.89096425e-02 -4.19075973e-02
+   4.28305045e-02  2.61122175e-03 -1.30611256e-01 -2.85200682e-02
+  -5.11999875e-02  2.68093012e-02 -1.14570104e-01 -3.05109136e-02
+  -1.62702370e-02  4.80846800e-02  8.93896970e-04  6.44779578e-02
+   4.38652560e-02  3.19205672e-02 -1.78937428e-02 -1.65771991e-02
+  -4.47455468e-03 -3.64656523e-02  3.36742075e-03  5.44976108e-02
+  -6.41032383e-02  1.68460682e-02 -7.34302402e-02  4.69969912e-03
+  -3.95569801e-02 -8.75319988e-02 -2.73055285e-02 -9.05813351e-02
+   3.63312215e-02 -3.51438485e-02 -6.94134757e-02 -4.86697666e-02
+   3.88115123e-02  2.88065448e-02 -3.81434476e-03  1.04722045e-01
+  -4.27029207e-02 -7.62562081e-02  6.13941438e-03  7.82212093e-02
+   5.37357293e-02 -5.85728511e-02 -1.93338841e-02  4.05723089e-03
+  -5.74210286e-02 -4.01199572e-02 -4.42387117e-03  2.47741751e-02
+  -2.67741317e-03 -1.23580182e-02 -1.00395335e-02  2.12561302e-02
+  -2.01879777e-02 -4.03770828e-04 -1.93099724e-03 -6.84197852e-03
+   2.35404242e-02 -6.06084689e-02 -2.19543409e-02 -2.46275906e-02
+  -4.00768816e-02 -5.13843931e-02  4.13189381e-02  3.33821736e-02
+   9.20405462e-02 -4.67906371e-02 -1.36807978e-01 -3.73610519e-02
+  -5.18854149e-02  5.75712807e-02 -4.12014946e-02 -3.69896740e-02
+   2.62704445e-03 -2.87110712e-02 -4.38006222e-02  1.87523440e-02
+   6.51573064e-04  8.46552476e-03 -2.14113705e-02 -2.51880102e-02
+  -1.54925762e-02  1.34954425e-02 -3.62190492e-02 -2.18263436e-02
+  -1.48909716e-02  2.19196230e-02 -1.95987284e-01  6.06948249e-02
+  -5.30634746e-02  2.72441003e-03 -1.75995696e-02 -2.86394823e-02
+   9.69196409e-02  2.65225619e-02  5.25722913e-02  2.60789283e-02
+   4.24100719e-02 -9.15690884e-02  3.27122472e-02 -3.02477665e-02
+   2.94721667e-02 -1.98178086e-02 -2.61241980e-02 -5.65101318e-02
+  -3.26577649e-02 -3.49337533e-02  3.56513597e-02  1.60610117e-02
+   1.78190842e-02 -2.35764477e-02 -2.11035293e-02 -1.17027782e-01
+   6.03379458e-02 -3.15807872e-02  3.18754725e-02 -1.58275180e-02
+  -7.20755756e-02  7.16856960e-03  5.37242442e-02 -4.36951872e-03
+  -6.23467676e-02 -1.99760646e-02 -3.87697178e-03 -4.41810936e-02
+  -1.35214422e-02  6.41732337e-03  1.47561198e-02  3.01127993e-02
+   3.80684063e-02 -1.21810390e-02  6.08398989e-02  2.00120769e-02
+   3.09702172e-03 -9.51845944e-02  2.87068598e-02  2.56999340e-02
+   3.97391319e-02  1.01706265e-02  1.78870019e-02  2.27956958e-02
+   2.83752624e-02  1.46477751e-03  1.39950532e-02  5.31130023e-02
+  -1.07980594e-01  7.80180618e-02 -6.09543920e-02  2.12478712e-02
+  -2.49395054e-02  1.01299034e-02  2.71795616e-02  1.93515345e-02
+  -4.77396883e-02 -2.61690356e-02  6.96857600e-03 -2.68714726e-02
+  -1.62325930e-02 -3.13690305e-02  4.32886891e-02 -1.11076818e-03
+  -5.34572685e-03 -1.23569567e-03  3.55163738e-02 -3.47531475e-02
+   2.47952691e-03 -2.16545090e-02 -1.32459430e-02  2.46339454e-03
+   1.89495161e-02 -2.47408692e-02  3.08225267e-02 -5.13934195e-02
+  -2.24171299e-02 -1.23932362e-01 -5.98519184e-02  1.10730305e-02
+   2.81909555e-02  1.19485430e-01  2.25766506e-02 -2.45823730e-02
+  -5.86059242e-02 -1.25065250e-02 -1.28190503e-01 -8.53348523e-03
+   4.30376604e-02  7.51590654e-02 -6.45138277e-03 -2.14760825e-02
+  -5.28111272e-02  1.80242714e-02  3.35801728e-02 -2.61562560e-02
+  -4.46047075e-03  4.34543751e-02  3.46105248e-02 -4.98805530e-02
+   1.12375934e-02 -1.69193279e-02  4.16856855e-02  2.13995352e-02
+   7.42392242e-02 -1.30590121e-03  1.14131039e-02 -2.26530153e-02
+   5.18507436e-02  6.83512613e-02 -5.85495792e-02 -4.69774790e-02
+  -1.72673408e-02 -2.16062032e-02 -1.96921229e-02 -3.05775665e-02
+  -3.34163047e-02  1.41015826e-02 -4.21850383e-02  9.77019072e-02
+  -6.75275270e-03 -1.14818383e-02 -2.11470481e-02  2.19886169e-01
+   3.99345299e-06  2.35892236e-02  6.22570328e-02  1.86051391e-02
+  -4.33489727e-03  5.39326444e-02 -4.54240805e-03  6.30110055e-02
+   2.39836406e-02 -2.02489123e-02 -5.53959236e-02 -3.13034616e-02
+   1.38795990e-02 -1.87792741e-02  1.04235642e-01  2.27020737e-02
+  -1.54238073e-02  5.37517406e-02  1.07229352e-02 -4.63134274e-02
+   1.57636544e-03  8.97858441e-02  3.49591598e-02  2.70782039e-02
+   1.51619893e-02  8.52711592e-03  5.50363958e-02  8.97390675e-03
+   1.74296321e-03  2.54223449e-03 -1.24154435e-02 -2.78889555e-02
+  -4.53452393e-02  1.30238682e-01 -4.69987765e-02 -1.54356044e-02
+  -9.00766775e-02 -3.19612660e-02 -3.12299468e-03  4.35677320e-02
+  -2.78886613e-02  4.02102508e-02 -4.71775308e-02 -5.49615286e-02
+   3.86284962e-02  5.13786823e-02  5.96450008e-02 -1.43772159e-02
+  -1.95639413e-02 -4.99742366e-02 -1.08450204e-02  1.06334807e-02
+   4.81510162e-02  3.20271626e-02  1.77853107e-02  9.39718913e-03
+  -2.01918110e-02 -2.86523830e-02  7.64807314e-03 -4.69774986e-03
+  -2.28864653e-03  4.39556735e-03 -2.85951421e-02  4.46613878e-02
+   1.95857789e-02  2.79107708e-02  7.77300596e-02 -3.91087867e-02
+   4.31395173e-02  3.49898711e-02 -2.85939244e-03  1.69127434e-02
+   5.36373146e-02  2.15922706e-02  3.59499902e-02 -1.25272125e-01
+   2.82875691e-02  1.28884369e-03 -5.13156354e-02 -3.34781930e-02
+   6.37144372e-02 -2.06121057e-03 -2.72091981e-02 -2.02482147e-03
+   2.54699886e-02  2.51269471e-02  8.02311674e-03 -1.14038102e-02
+  -6.72839135e-02  4.43373397e-02  4.14112359e-02 -5.73338047e-02
+   1.80220809e-02 -2.82109622e-02 -5.21320738e-02  2.67268661e-02
+   2.67039705e-02  5.28999306e-02  3.11835725e-02  1.19747579e-01
+  -4.10909019e-02 -1.86657291e-02  2.42956523e-02  5.83397895e-02
+  -3.29870876e-04 -1.52433598e-02  2.64344476e-02 -4.33066487e-02
+   3.40242088e-02  5.58039658e-02  3.88984904e-02 -1.76622774e-02
+  -2.99196728e-02  4.55157980e-02 -4.71571535e-02  6.78889006e-02
+   2.83276048e-02  9.48860869e-03 -8.74264240e-02 -7.94560090e-03
+  -7.39997346e-03  4.06864472e-02  1.92458071e-02  1.37644820e-03
+   2.18620095e-02 -3.89714912e-02  3.35922022e-03 -5.71915172e-02
+  -2.49433126e-02 -2.72264965e-02 -9.40174330e-04  3.55726592e-02
+   1.77304130e-02  2.35498045e-02  1.72189865e-02 -1.97696295e-02
+   1.92245971e-02 -3.89554910e-02  2.36684904e-02  1.67590342e-02
+   1.68634765e-02  4.08840738e-02 -2.06802413e-02 -4.92059849e-02
+   4.17770771e-03 -4.15087081e-02  1.69355160e-04  1.91629436e-02
+   1.18722133e-02  6.41265959e-02 -8.09145253e-03 -4.10280377e-02
+  -3.38687301e-02  5.06507605e-02 -1.02865957e-02 -3.36885601e-02
+  -3.08964998e-02  5.00182807e-03  1.70181114e-02  1.06664039e-02
+  -3.72510334e-03 -5.51096313e-02 -9.83289443e-03  8.82381760e-03
+  -6.23023952e-04  2.88234092e-02  1.40929418e-02 -6.13080673e-02
+   7.92383216e-03  2.26441920e-02 -3.20071429e-02  3.65081336e-03
+  -4.79900325e-03 -1.23166749e-02 -1.59953292e-02 -1.40047343e-02
+  -1.42640690e-03 -1.62272733e-02  4.60428149e-02  1.02073699e-02
+   2.92985775e-02  2.38954220e-02  3.53008546e-02  3.17673050e-02
+  -1.67830139e-01  1.44973409e-03  4.56212321e-03 -2.66888682e-02
+  -6.46047443e-02 -9.20883287e-03 -8.61900672e-03  5.18196113e-02
+  -6.33662567e-02 -2.66609546e-02  1.58609059e-02  2.94734612e-02
+   8.47327411e-02  4.21403311e-02 -1.96675099e-02  2.32074764e-02
+  -5.93886292e-03  2.92481855e-02 -7.57001787e-02  7.61545449e-02
+   4.57530022e-02 -1.69867128e-02 -4.09806445e-02 -2.62491591e-02
+   7.62922736e-03 -2.66583618e-02  5.06807230e-02 -2.06290595e-02
+  -2.85846926e-02 -6.95145875e-02  2.07406674e-02 -1.00043034e-02
+  -1.77540928e-02 -7.19402265e-03  1.89410765e-02  3.09473760e-02
+   6.99561387e-02 -1.78024895e-03  9.12715271e-02  1.56010417e-02
+   1.95419304e-02 -1.96981672e-02 -1.43306656e-02 -2.30017584e-02
+  -1.97074860e-02 -1.73946153e-02  7.14540184e-02 -4.94420566e-02
+  -3.41562666e-02  2.81148143e-02 -9.25774919e-04  7.43212551e-02
+   2.98190601e-02  2.37292354e-03 -1.76462589e-03 -2.29976662e-02
+   1.77146904e-02 -2.57713581e-03  1.65236518e-02 -4.09319587e-02
+   5.67580685e-02  2.26220898e-02  5.17777018e-02 -1.26006026e-02
+  -1.87114310e-02  1.53070474e-02  7.92830661e-02 -4.78262128e-03
+   4.19949628e-02 -2.73619574e-02 -1.73700601e-02  1.59224099e-03
+  -4.39214073e-02 -2.02826876e-02 -2.63741724e-02  3.39432880e-02]]
